@@ -3,7 +3,7 @@
 ![is_cool](https://img.shields.io/badge/is_cool-yes-blue)
 ![build](https://img.shields.io/badge/build-passing-brightgreen)
 ![license](https://img.shields.io/badge/license-GPLv3-red)
-![platform](https://img.shields.io/badge/platform-desktop%20%7C%20laptop%20%7C%20phone-cyan)
+![platformsupport]([https://img.shields.io/badge/supports-desktop,laptop-cyan](https://img.shields.io/badge/platform%20support-desktops%20and%20laptops-informational?logo=&style=plastic&logoColor=333333&color=666666&labelColor=2192e8))
 ![version](https://img.shields.io/badge/version-1.0.0-neon)
 ![open_source](https://img.shields.io/badge/open%20source-yes-ff69b4)
 
